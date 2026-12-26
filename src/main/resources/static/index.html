@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Log Analytics Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Log Analytics Dashboard</h1>
+            <p>API Performance and Monitoring System</p>
+        </header>
+
+
+        <!-- Dashboard Statistics -->
+
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total Requests</h3>
+                <h2 id="totalRequests">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Successful Requests</h3>
+                <h2 id="successRequests">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Failed Requests</h3>
+                <h2 id="failedRequests">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Success Rate</h3>
+                <h2 id="successRate">0%</h2>
+            </div>
+
+        </section>
+
+
+        <!-- Response Time Statistics -->
+
+        <section class="stats">
+
+            <div class="card">
+                <h3>Average Response Time</h3>
+                <h2 id="averageTime">0 ms</h2>
+            </div>
+
+            <div class="card">
+                <h3>Fastest Response</h3>
+                <h2 id="fastestTime">0 ms</h2>
+            </div>
+
+            <div class="card">
+                <h3>Slowest Response</h3>
+                <h2 id="slowestTime">0 ms</h2>
+            </div>
+
+        </section>
+
+
+        <!-- HTTP Status Code Analysis -->
+
+        <section class="history">
+
+            <h2>HTTP Status Code Analysis</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Status Code</th>
+                        <th>Category</th>
+                        <th>Count</th>
+                    </tr>
+                </thead>
+
+                <tbody id="statusTable"></tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- API Request History -->
+
+        <section class="history">
+
+            <h2>API Request History</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Timestamp</th>
+                        <th>Method</th>
+                        <th>Endpoint</th>
+                        <th>Status Code</th>
+                        <th>Response Time</th>
+                    </tr>
+                </thead>
+
+                <tbody id="requestTable"></tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- API Failure Analysis -->
+
+        <section class="history">
+
+            <h2>API Failure Analysis</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Endpoint</th>
+                        <th>Total Requests</th>
+                        <th>Failed Requests</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="failureTable"></tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Endpoint Response Time Analysis -->
+
+        <section class="history">
+
+            <h2>Endpoint Response Time Analysis</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Endpoint</th>
+                        <th>Average Response Time</th>
+                    </tr>
+                </thead>
+
+                <tbody id="responseTimeTable"></tbody>
+
+            </table>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
